@@ -81,6 +81,7 @@ Taproot 是比特幣自 SegWit 以來最重大的升級，包含三個 BIP：
 * **[Taipei Ethereum Meetup 的 Bitcoin 板](https://medium.com/taipei-ethereum-meetup/bitcoin/home)** - 這邊有許多剛接觸 Ethereum 的朋友，順便撰寫了一些 Bitcoin 的讀書心得，值得大家參考。
 * [論文] **[The Bitcoin Whitepaper](https://bitcoin.org/bitcoin.pdf)** - 這是由 Satoshi Nakamoto 所撰寫的比特幣原始的論文。
 * **[The Bitcoin Wiki](https://en.bitcoin.it/wiki/Main_Page)** - 由 Bitcoin Core 的成員參與貢獻的比特幣維基百科。
+* **[Meridian 2140（簡體中文）](https://meridian2140.org/zh/start)** - 免費的比特幣入門指南，說明什麼是私鑰、如何使用自己的錢包，並附上名詞解釋與原始資料的連結。
 * [書] **[Mastering Bitcoin](https://github.com/bitcoinbook/bitcoinbook/blob/develop/book.asciidoc)** - 面向開發人員，前兩章對比特幣的介紹也適用於非開發人員。任何對技術有基本瞭解的人都可以閱讀前兩章，以深入瞭解比特幣。
   * [繁體中文 – Mastering Bitcoin 2nd Edition – 繁中](https://github.com/ChenPoWei/bitcoinbook_2nd_zh)
   * [簡體中文 – 精通比特币（第二版）](http://book.8btc.com/masterbitcoin2cn)
